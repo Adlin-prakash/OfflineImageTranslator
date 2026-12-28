@@ -1,0 +1,14 @@
+adenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.log
+models/*
+!models/.gitkeep
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
